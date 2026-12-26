@@ -7,7 +7,7 @@ on:
     - cron: "30 0 * * *" # 06:00 IST
   workflow_dispatch:
   push:
-    branches: [main, profile-v2]
+    branches: [main]
     paths: ["scripts/**", ".github/workflows/**", "README.md"]
 
 permissions:
