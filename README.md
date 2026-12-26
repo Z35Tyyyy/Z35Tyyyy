@@ -14,7 +14,7 @@ I build LLM agents and the evals that keep them honest: retrieval that cites its
 
 ### Things I've built
 
-| | |
+| Project | What it does |
 | --- | --- |
 | **[sourcebound](https://github.com/Z35Tyyyy/sourcebound)** | A RAG API that answers only from your documents, checks every citation against what it actually retrieved, and refuses when the documents can't support an answer.<br><sub>FastAPI · LangGraph · Pinecone · Gemini</sub> |
 | **[ai_support_agent](https://github.com/Z35Tyyyy/ai_support_agent)** | A support agent that drafts a reply only when its intent classifier is confident, and otherwise hands off to a human with a reason. Graded against a hand-checked golden set.<br><sub>Python · retrieval · eval harness</sub> |
