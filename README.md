@@ -52,7 +52,7 @@ I build LLM agents and the evals that keep them honest: retrieval that cites its
 <p align="center">
   <a href="https://www.kanishkkkk.xyz">Website</a> ·
   <a href="https://www.kanishkkkk.xyz/#blog">Blog</a> ·
-  <a href="https://x.com/KanishkS40568">X</a> ·
+  <a href="https://x.com/singhkanishk778">X</a> ·
   <a href="https://www.linkedin.com/in/kanishk-singh-a097a2117/">LinkedIn</a> ·
   <a href="mailto:kanishksingh778@gmail.com">Email</a>
 </p>
